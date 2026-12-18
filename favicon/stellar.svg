@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Stellar's Home</title>
+  <style>
+    .bg { fill: #2b2d33; }
+    .paper { fill: #e9e6df; }
+    .fold { fill: none; stroke: #9a968e; stroke-width: 2.5; stroke-linejoin: round; }
+    @media (prefers-color-scheme: dark) { .bg { fill: #e9e6df; } .paper { fill: #2b2d33; } .fold { stroke: #77736c; } }
+  </style>
+  <rect class="bg" x="2" y="2" width="60" height="60" rx="14"/>
+  <rect class="paper" x="12" y="19" width="40" height="27" rx="3"/>
+  <path class="fold" d="M13 21 L32 35 L51 21"/>
+</svg>
