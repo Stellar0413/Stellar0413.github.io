@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1696" height="280" viewBox="-160 -20 1696 280">
+	<defs>
+		<filter id="vapour" x="-.2" y="-.6" width="1.4" height="2.2">
+			<feTurbulence type="fractalNoise" baseFrequency=".009 .032" numOctaves="4" seed="11" result="noise" />
+			<feDisplacementMap in="SourceGraphic" in2="noise" scale="60" xChannelSelector="R" yChannelSelector="G" />
+			<feGaussianBlur stdDeviation="3 1.8" />
+		</filter>
+	</defs>
+	<g filter="url(#vapour)" fill="#fffff5">
+		<path opacity=".24" d="M-100 155Q168 119 275 138Q128 137 151 157L10 171L-100 172ZM479 198Q697 170 858 178Q718 182 670 203L739 207L589 206Z" />
+		<path opacity=".36" d="M830 116Q907 91 1033 88Q1092 84 1190 50L1492 18L1470 76Q1359 69 1292 91L1137 93Q1035 116 830 116Z" />
+		<path opacity=".34" d="M753 143L980 116L1090 113L982 127L899 133ZM-128 223Q60 181 243 186Q77 199 49 217ZM1021 209Q1132 175 1302 181L1451 156L1530 202Q1360 198 1255 207L1290 213L1142 217L1218 200Z" />
+	</g>
+</svg>
